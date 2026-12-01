@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-01T08:11:04.481Z",
+  "checkedAt": "2026-12-01T11:09:14.697Z",
   "target": "https://ahlicuan99.blogspot.com/",
-  "totalPages": 3,
-  "pagesWithIssues": 3,
-  "totalIssues": 8,
+  "totalPages": 1,
+  "pagesWithIssues": 1,
+  "totalIssues": 3,
   "technical": {
     "robotsTxt": {
       "url": "https://ahlicuan99.blogspot.com/robots.txt",
-      "status": 404,
-      "ok": false
+      "status": 200,
+      "ok": true
     },
     "sitemapXml": {
       "url": "https://ahlicuan99.blogspot.com/sitemap.xml",
@@ -20,39 +20,7 @@
     {
       "url": "https://ahlicuan99.blogspot.com/",
       "httpStatus": 200,
-      "title": "ahlicuan",
-      "description": "",
-      "canonical": "https://ahlicuan99.blogspot.com/",
-      "h1Count": 1,
-      "images": 6,
-      "imagesMissingAlt": 5,
-      "robots": "",
-      "issues": [
-        "Meta description belum ada",
-        "5 gambar belum memiliki teks ALT"
-      ],
-      "ok": false
-    },
-    {
-      "url": "https://ahlicuan99.blogspot.com/2026/11/7-cara-menghasilkan-uang-dari-internet.html",
-      "httpStatus": 200,
-      "title": "ahlicuan: 7 Cara Menghasilkan Uang dari Internet Tahun 2027, Modal HP Bisa Mulai dari Rumah!",
-      "description": "",
-      "canonical": "https://ahlicuan99.blogspot.com/2026/11/7-cara-menghasilkan-uang-dari-internet.html",
-      "h1Count": 1,
-      "images": 6,
-      "imagesMissingAlt": 5,
-      "robots": "",
-      "issues": [
-        "Meta description belum ada",
-        "5 gambar belum memiliki teks ALT"
-      ],
-      "ok": false
-    },
-    {
-      "url": "https://ahlicuan99.blogspot.com/feeds/posts/default",
-      "httpStatus": 200,
-      "title": "",
+      "title": "Captcha Validation",
       "description": "",
       "canonical": "",
       "h1Count": 0,
@@ -60,7 +28,6 @@
       "imagesMissingAlt": 0,
       "robots": "",
       "issues": [
-        "Judul halaman kosong",
         "Meta description belum ada",
         "Canonical URL belum ditemukan",
         "Tidak ditemukan heading H1"
