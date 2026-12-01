@@ -1,5 +1,12 @@
 [
   {
+    "checkedAt": "2026-12-01T13:45:59.883Z",
+    "status": "UP",
+    "total": 1,
+    "successful": 1,
+    "failures": 0
+  },
+  {
     "checkedAt": "2026-12-01T11:09:10.182Z",
     "status": "UP",
     "total": 1,
@@ -1167,12 +1174,5 @@
     "total": 1,
     "successful": 0,
     "failures": 1
-  },
-  {
-    "checkedAt": "2026-11-23T07:12:59.673Z",
-    "status": "UP",
-    "total": 3,
-    "successful": 3,
-    "failures": 0
   }
 ]
