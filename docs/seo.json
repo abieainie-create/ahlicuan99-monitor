@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-02T04:03:12.635Z",
+  "checkedAt": "2026-12-02T07:00:09.432Z",
   "target": "https://ahlicuan99.blogspot.com/",
-  "totalPages": 2,
-  "pagesWithIssues": 2,
-  "totalIssues": 6,
+  "totalPages": 1,
+  "pagesWithIssues": 1,
+  "totalIssues": 3,
   "technical": {
     "robotsTxt": {
       "url": "https://ahlicuan99.blogspot.com/robots.txt",
@@ -19,35 +19,18 @@
   "pages": [
     {
       "url": "https://ahlicuan99.blogspot.com/",
-      "httpStatus": 429,
-      "title": "https://ahlicuan99.blogspot.com/",
+      "httpStatus": 200,
+      "title": "giriucat.com | 502: Bad gateway",
       "description": "",
       "canonical": "",
-      "h1Count": 0,
+      "h1Count": 1,
       "images": 0,
       "imagesMissingAlt": 0,
-      "robots": "",
+      "robots": "noindex, nofollow",
       "issues": [
-        "Halaman tidak merespons normal",
         "Meta description belum ada",
         "Canonical URL belum ditemukan",
-        "Tidak ditemukan heading H1"
-      ],
-      "ok": false
-    },
-    {
-      "url": "https://www.google.com/policies/terms/",
-      "httpStatus": 200,
-      "title": "Google Terms of Service – Privacy & Terms – Google",
-      "description": "",
-      "canonical": "https://policies.google.com/terms?hl=en-US",
-      "h1Count": 12,
-      "images": 15,
-      "imagesMissingAlt": 13,
-      "robots": "",
-      "issues": [
-        "Meta description belum ada",
-        "13 gambar belum memiliki teks ALT"
+        "Halaman memakai noindex"
       ],
       "ok": false
     }
