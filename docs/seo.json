@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T07:00:09.432Z",
+  "checkedAt": "2026-12-02T09:29:35.172Z",
   "target": "https://ahlicuan99.blogspot.com/",
   "totalPages": 1,
   "pagesWithIssues": 1,
@@ -20,17 +20,17 @@
     {
       "url": "https://ahlicuan99.blogspot.com/",
       "httpStatus": 200,
-      "title": "giriucat.com | 502: Bad gateway",
+      "title": "Verification",
       "description": "",
       "canonical": "",
-      "h1Count": 1,
+      "h1Count": 0,
       "images": 0,
       "imagesMissingAlt": 0,
-      "robots": "noindex, nofollow",
+      "robots": "",
       "issues": [
         "Meta description belum ada",
         "Canonical URL belum ditemukan",
-        "Halaman memakai noindex"
+        "Tidak ditemukan heading H1"
       ],
       "ok": false
     }
