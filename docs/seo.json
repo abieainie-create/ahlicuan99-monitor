@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T01:51:08.671Z",
+  "checkedAt": "2026-12-04T03:31:54.197Z",
   "target": "https://ahlicuan99.blogspot.com/",
   "totalPages": 1,
   "pagesWithIssues": 1,
@@ -20,7 +20,7 @@
     {
       "url": "https://ahlicuan99.blogspot.com/",
       "httpStatus": 200,
-      "title": "Captcha Validation",
+      "title": "Verification",
       "description": "",
       "canonical": "",
       "h1Count": 0,
