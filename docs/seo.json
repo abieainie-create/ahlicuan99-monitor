@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T00:56:30.292Z",
+  "checkedAt": "2026-12-21T06:38:09.732Z",
   "target": "https://ahlicuan99.blogspot.com/",
   "totalPages": 2,
   "pagesWithIssues": 2,
@@ -7,8 +7,8 @@
   "technical": {
     "robotsTxt": {
       "url": "https://ahlicuan99.blogspot.com/robots.txt",
-      "status": 404,
-      "ok": false
+      "status": 200,
+      "ok": true
     },
     "sitemapXml": {
       "url": "https://ahlicuan99.blogspot.com/sitemap.xml",
