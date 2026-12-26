@@ -1,5 +1,12 @@
 [
   {
+    "checkedAt": "2026-12-26T00:53:40.495Z",
+    "status": "ISSUES",
+    "total": 1,
+    "successful": 0,
+    "failures": 1
+  },
+  {
     "checkedAt": "2026-12-25T20:58:48.804Z",
     "status": "ISSUES",
     "total": 1,
@@ -1163,13 +1170,6 @@
   },
   {
     "checkedAt": "2026-12-05T17:36:59.734Z",
-    "status": "UP",
-    "total": 1,
-    "successful": 1,
-    "failures": 0
-  },
-  {
-    "checkedAt": "2026-12-05T16:37:30.862Z",
     "status": "UP",
     "total": 1,
     "successful": 1,
