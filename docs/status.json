@@ -1,15 +1,15 @@
 {
-  "checkedAt": "2027-01-01T03:22:48.577Z",
+  "checkedAt": "2027-01-01T11:56:56.094Z",
   "target": "https://ahlicuan99.blogspot.com/",
   "total": 1,
-  "successful": 1,
-  "failures": 0,
-  "status": "UP",
+  "successful": 0,
+  "failures": 1,
+  "status": "ISSUES",
   "pages": [
     {
       "url": "https://ahlicuan99.blogspot.com/",
-      "status": 200,
-      "ok": true
+      "status": 429,
+      "ok": false
     }
   ]
 }
